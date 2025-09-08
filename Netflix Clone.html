@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Login</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        Body{
+            background: url("https://assets.nflxext.com/ffe/siteui/vlv3/3aee1df0-dc6a-4c25-9e7e-4f1db7d5f631/1e3e6b48-63a3-44e5-9f3d-8ed7cdd5f63a/IN-en-20230814-popsignuptwoweeks-perspective_alpha_website_large.jpg") no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-attachment: fixed;
+        }
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+            z-index: -1;
+        }
+        .login-box h2{
+            margin-bottom: 25px;
+            font-size: 28px;
+        }
+        .login-box input{
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 4px;
+            background: #333;
+            color: white;
+            font-size: 14px;
+        }
+        .login-box button {
+            width: 100%;
+            padding: 12px;
+            margin: 15px 0;
+            border: none;
+            border-radius: 4px;
+            background: #e50914;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .login-box button:hover {
+            background: #f40612;
+        }
+        .options {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: #b3b3b3;
+        }
+        .options a {
+            color: #b3b3b3;
+            text-decoration: none;
+        }
+        .options a:hover {
+            text-decoration: underline;
+        }
+        .signup {
+            margin-top: 25px;
+            font-size: 14px;
+            color: #b3b3b3;
+        }
+        .signup a{
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .signup a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>Sign In</h2>
+        <form>
+            <input type="text" placeholder="Email or Phone number" required>
+            <input type="text" placeholder="Password" required>
+            <button type="submit">Sign In</button>
+            <div class="options">
+                <label><input type="checkbox">Remeber me</label>
+                <a href="#">Need help</a>
+            </div>
+            <div class="signup">
+                New to Netflix? <a href="#">Sign up now</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
